@@ -1,0 +1,13 @@
+{
+  "name": "clippy-recreation",
+  "version": "1.0.0",
+  "description": "A desktop app recreation of Clippy, the iconic Microsoft Office Assistant",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "dependencies": {
+    "electron": "^latest"
+  }
+} 
